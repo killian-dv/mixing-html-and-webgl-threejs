@@ -147,11 +147,11 @@ const points = [
   },
   {
     position: new THREE.Vector3(0.5, 0.8, -1.6),
-    element: document.querySelector(".point-1"),
+    element: document.querySelector<HTMLDivElement>(".point-1"),
   },
   {
     position: new THREE.Vector3(1.6, -1.3, -0.7),
-    element: document.querySelector(".point-2"),
+    element: document.querySelector<HTMLDivElement>(".point-2"),
   },
 ];
 
